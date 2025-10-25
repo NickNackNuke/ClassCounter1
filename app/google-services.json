@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788080139299",
+    "project_id": "classcounter-2f9e9",
+    "storage_bucket": "classcounter-2f9e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788080139299:android:80b531e752f3caa976a596",
+        "android_client_info": {
+          "package_name": "com.classcounter.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClrNRt3FVpI3Ltkyfq98Q_5mXsO74WXJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

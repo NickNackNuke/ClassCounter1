@@ -1,4 +1,4 @@
-package com.example.classcounter
+package com.classcounter.app
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity

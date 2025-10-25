@@ -1,4 +1,4 @@
-package com.example.classcounter
+package com.classcounter.app
 
 
 import android.os.Bundle
@@ -11,6 +11,7 @@ import android.widget.Toast
 import android.content.Intent
 import android.widget.ImageButton
 import androidx.fragment.app.Fragment
+import com.google.firebase.auth.FirebaseAuth
 
 class HomeFragment : Fragment(), HomeContract.View {
 
@@ -43,11 +44,19 @@ class HomeFragment : Fragment(), HomeContract.View {
         presenter.load()
         btnBack = view.findViewById(R.id.btnBack)
 
-       btnBack.setOnClickListener {
-            val intent = Intent(requireContext(), Login::class.java)
+        btnBack.setOnClickListener {
+            // optional: if you want logout on back
+            FirebaseAuth.getInstance().signOut()
+
+            val intent = Intent(requireActivity(), Login::class.java).apply {
+                addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or
+                        Intent.FLAG_ACTIVITY_NEW_TASK or
+                        Intent.FLAG_ACTIVITY_CLEAR_TASK)
+            }
             startActivity(intent)
-            requireActivity().finish()
+            requireActivity().finish()  // kill MainActivity (the host of this fragment)
         }
+
 
         btnActivityLog.setOnClickListener {
             presenter.onViewActivityLogClicked()

@@ -1,4 +1,4 @@
-package com.example.classcounter
+package com.classcounter.app
 
 class HomePresenter : HomeContract.Presenter {
     private var view: HomeContract.View? = null

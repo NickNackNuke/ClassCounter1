@@ -1,4 +1,4 @@
-package com.example.classcounter
+package com.classcounter.app
 
 interface HomeContract {
     interface View {
